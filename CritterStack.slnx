@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CritterStack.Api/CritterStack.Api.csproj" />
+  <Project Path="CritterStack.AppHost/CritterStack.AppHost.csproj" />
+  <Project Path="CritterStack.ServiceDefaults/CritterStack.ServiceDefaults.csproj" />
+</Solution>

@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Aspire.Keycloak.Authentication" Version="13.3.0-preview.1.26256.5" />
+        <PackageReference Include="Aspire.StackExchange.Redis" Version="13.3.0" />
+        <PackageReference Include="Aspire.StackExchange.Redis.DistributedCaching" Version="13.3.0" />
+        <PackageReference Include="Marten" Version="8.36.0" />
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.7"/>
+        <PackageReference Include="Scalar.AspNetCore" Version="2.14.11" />
+        <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
+        <PackageReference Include="Serilog.Sinks.OpenTelemetry" Version="4.2.1-nblumhardt-02317" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.7" />
+        <PackageReference Include="Swashbuckle.AspNetCore.Swagger" Version="10.1.7" />
+        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.1.7" />
+        <PackageReference Include="WolverineFx.FluentValidation" Version="5.38.0" />
+        <PackageReference Include="WolverineFx.Http" Version="5.38.0" />
+        <PackageReference Include="WolverineFx.Http.FluentValidation" Version="5.38.0" />
+        <PackageReference Include="WolverineFx.Marten" Version="5.38.0" />
+        <PackageReference Include="WolverineFx.RabbitMQ" Version="5.38.0" />
+        <PackageReference Include="ZiggyCreatures.FusionCache" Version="2.6.0" />
+        <PackageReference Include="ZiggyCreatures.FusionCache.Backplane.StackExchangeRedis" Version="2.6.0" />
+        <PackageReference Include="ZiggyCreatures.FusionCache.Serialization.SystemTextJson" Version="2.6.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\CritterStack.ServiceDefaults\CritterStack.ServiceDefaults.csproj" />
+    </ItemGroup>
+
+</Project>

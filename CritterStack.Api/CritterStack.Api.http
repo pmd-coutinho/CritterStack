@@ -1,0 +1,6 @@
+@CritterStack.Api_HostAddress = http://localhost:5079
+
+GET {{CritterStack.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
